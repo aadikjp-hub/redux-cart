@@ -1,0 +1,10 @@
+{
+  "files": {
+    "main.js": "/redux-cart/static/js/main.edf58439.js",
+    "index.html": "/redux-cart/index.html",
+    "main.edf58439.js.map": "/redux-cart/static/js/main.edf58439.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.edf58439.js"
+  ]
+}
